@@ -1,5 +1,25 @@
 # ONG EDUCATION ODD — Site web
 
+## État actuel au 2026-11-13
+
+Capitalisation complémentaire : [choix du dépôt et lancement local](docs/transmission/2026-11-13/complement-clonage-et-lancement.md). Bon dépôt confirmé : `odd-website` ; ancien clone Django absent et Python 3.12.10 vérifié. Aucun serveur relancé ni test HTTP rejoué pour cette documentation. La prochaine action ci-dessous reste inchangée.
+
+Merge v2 vérifié sur `main` : `3620ec9` (parents `3cccfae` et `2473c4f`). La référence locale `origin/main` est alignée ; aucun fetch ni déploiement effectué aujourd'hui. Le push de main et du tag `v1-design-sauvegarde` est attesté historiquement dans le chat.
+
+Contrôles du jour : quatre scripts JS valides, 17 objectifs, 169 cibles et 169 codes uniques. Navigateur, formulaires, déploiement distant et comparaison ONU non rejoués. « 100 % conforme » reste une conclusion historique avec référentiel mixte, pas une certification actuelle.
+
+**Prochaine action unique :** faire valider par l'ONG le destinataire Web3Forms et effectuer un envoi de contrôle autorisé.
+
+Risques : réception historiquement chez le développeur ; informations juridiques, actualités et état de production à confirmer. Modification préexistante de `.claude/settings.local.json` conservée. Aucun commit/push pour cette documentation.
+
+[Transmission complète du 13 novembre](docs/transmission/2026-11-13/README.md).
+
+Complément de capitalisation ajouté le 13 novembre : décisions de charte et navbar, fonctionnement réel Sheets/images, limites des preuves historiques et procédure client. Syntaxe de `actualites.js`, `includes.js` et `header.js` contrôlée à nouveau sans erreur ; aucune modification du produit ni publication.
+
+## Archive du statut du 14 juin 2026
+
+Le contenu ci-dessous est conservé comme historique, ne décrit plus l'état courant et ne constitue pas une liste d'actions à exécuter.
+
 **Dernière MAJ : 2026-06-14**
 
 ## 🎯 Phase
